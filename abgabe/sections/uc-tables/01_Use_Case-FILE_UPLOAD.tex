@@ -1,0 +1,34 @@
+\begin{tabularx}{\linewidth}{|p{3.5cm}|X|}
+	\hline
+	\textbf{UC 1}		& \textbf{Foliensätze hochladen} \\ \hline
+	\textbf{Umfeld}			& Similar Slides \\ \hline
+	\textbf{Systemgrenze}	& Similar Slides \\ \hline
+	\textbf{Ebene}			& Hauptaufgabe \\ \hline
+	\textbf{Hauptakteur}	& Dozierende \\ \hline
+	\textbf{Stakeholder}
+        & Dozierende möchten ihre Folien in einem Repository ablegen  \\
+        \hline
+	\textbf{Voraussetzungen}   & Das Repository existiert und hat eine Schaltfläche, mit der neue Dateien hochgeladen werden können \\ \hline
+	\textbf{Garantie}          & Die hochgeladenen Folien gehen nicht verloren\\ \hline
+	\textbf{Erfolgsfall}       & Der Foliensatz wurde in die Software Similar Slides hochgeladen, neue Folien werden neu gespeichert, bereits vorhandene Folien werden nicht gespeichert, Folien, die ähnlich zu bereits vorhandenen Folien sind werden neben diesen gespeichert \\ \hline
+	\textbf{Auslöser}          & Dozierende wählen \glqq neuen Foliensatz hochladen\grqq \\ \hline	
+	\textbf{Hauptszenario}			
+        & 1. Programm öffnet Dateiauswahlfenster\\
+	    & 2. Dozierende wählt eine .pptx-Datei aus\\
+		& 3. Dozierende drückt \glqq hochladen\grqq\\
+		& 4. Programm lädt die Datei hoch \\
+        & 5. Ähnlichkeitsmaß prüft, ob die aktuelle Folie ähnlich zu Folien im Repository ist \\
+        & 6. Folien werden gespeichert, nicht gespeichert oder neben anderen Folien gespeichert \\
+        & 7. Schritt fünf und sechs werden für jede Folie im hochgeladenen Foliensatz wiederholt \\
+        \hline
+	\textbf{Erweiterung}			
+        & 2a. WENN das Format nicht .pptx ist DANN erhält die Dozierende eine Fehlermeldung \\ 
+		& 4a. WENN der Upload aus einem anderen Grund (z.B. Verbindungsprobleme) fehlschlägt DANN erhält die Dozierende eine entsprechende Fehlermeldung \\
+        & 6a. WENN die Folie bereits im Repository enthalten ist DANN wird die Folie nicht gespeichert \\
+        & 6b. WENN die Folie ähnlich zu Folien im Repository ist DANN wird die Folie neben diesen gespeichert \\
+        & 6c. WENN die Folie zu keiner Folie im Repository ähnlich ist DANN wird sie neu gespeichert \\
+        & 7a. WENN keine weiteren Folien mehr geprüft werden können DANN erhält die Dozierende eine bestätigende Meldung \\
+        \hline
+	\textbf{Priorität}     & unverzichtbar \\ \hline
+	\textbf{Technologie}   & File Upload Komponente \\ \hline
+\end{tabularx}

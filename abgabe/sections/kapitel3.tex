@@ -2,9 +2,21 @@
 
 % Fertigen Sie hier eine Liste aller funktionalen Anforderungen an. Halten Sie sich dabei an die Formatierung aus der Vorlesung und Übung. Sortieren Sie die Anforderungen nach Priorität. Die Priorität erhalten Sie aus dem Video. Falls etwas unklar ist, fragen Sie Ihren Customer-Proxy.
 
+\begin{enumerate}
+    \item Es muss ein Repository geben, in das Foliensätze hochgeladen werden können
+    \item Es soll möglich sein einzelne Folien aus dem Repo zu PowerPoint zu kopieren
+    \item Similar Slides soll Folien, die sich genau so schon im Repo befinden nicht nochmal speichern
+    \item Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden, sortiert nach Änderungsdatum
+    \item Ein Ähnlichkeitsmaß soll die Ähnlichkeit der Folien messen
+    \item Es muss möglich sein, neue Folien im Repository speichern zu können
+    \item Man sollte kleinere Behälter im Repo anlegen können, in denen Mitarbeiter ihre Foliensätze hochladen können
+\end{enumerate}
+
 \subsection{Use Case-Diagramm}
 
 % Viele der folgenden Unterkapitel sind leer. Füllen Sie sie entsprechend Ihren SWT-Kenntnissen; bedenken Sie dabei auch, dass ein UML-Diagramm oder auch ein Use Case ohne Erläuterung oft nicht aussagekräftig ist. Scheuen Sie sich also nicht, noch Kommentare oder weitere Angaben zu machen, wenn das der Klärung dient
+
+\includegraphics[scale=0.6]{sections/Unbenanntes Diagramm.drawio.png}
 
 \pagebreak
 
@@ -16,13 +28,14 @@
 %%%% BEGIN - VORLAGE FÜR USE CASES %%%%
 % Erstellen Sie eine eigene Datei für jeden Use Case
 
-\subsubsection{UC: TITEL}
+\subsubsection{UC: Foliensätze hochladen}
 
-\input{sections/uc-tables/01_Use-Case_USE-CASE-TITEL}
+\input{sections/uc-tables/01_Use_Case-FILE_UPLOAD}
 \\[0.5cm]
-\textbf{Erläuterungen und Details}
-\begin{itemize}
-    \item 
-\end{itemize}
 
+\subsubsection{UC: Folien ansehen}
+\input{sections/uc-tables/02_Use_Case-FOLIEN_ANSEHEN}
+
+\subsubsection{UC: Einzelne Folien rauskopieren}
+\input{sections/uc-tables/03_Use_Case-FOLIEN_KOPIEREN}
 %%%% END - VORLAGE FÜR USE CASES %%%%
