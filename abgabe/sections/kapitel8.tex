@@ -3,5 +3,19 @@
 % Beschreiben Sie hier alle möglichen Fach- oder Domänenbegriffe, damit alle Stakeholder die Spezifikation nachvollziehen können.
 
 \begin{description}
-    \item[KEYWORD] DESCRIPTION
+    \item[Ähnlichkeitsmaß] Verfahren, mit dem Similar Slides berechnet, wie ähnlich sich zwei Folien sind. Dazu werden Titel, Graphiken, Bilder und Text der Folien verglichen und unterschiedlich gewichtet. Anhand des Ergebnisses entscheidet die Software, ob eine Folie neu gespeichert, neben ähnlichen Folien gespeichert oder nicht gespeichert wird.
+
+    \item[Customer Proxy] Person, die im Projekt stellvertretend für den Kunden auftritt. Offene Fragen zu den Anforderungen werden mit ihr geklärt (hier: OneTutor LLM).
+
+    \item[Dozierende] Hauptnutzer*innen von Similar Slides. Gemeint sind Dozent*innen einer Veranstaltung sowie ihre wissenschaftlichen Mitarbeitenden, die Vorlesungs- und Übungsfolien erstellen und pflegen.
+
+    \item[Foliensatz] Eine .pptx-Datei, die mehrere Folien enthält, z.\,B. die Präsentation für eine Vorlesung oder das Skript einer Veranstaltung.
+
+    \item[.pptx] Dateiformat von Microsoft PowerPoint für Präsentationen. Es ist das einzige Format, das Similar Slides unterstützt.
+
+    \item[Repository] Zentraler Speicherort von Similar Slides, in dem alle hochgeladenen Folien organisiert abgelegt werden. Soll das dezentrale lokale Speichern der Folien auf Arbeitsrechnern durch eine zentrale Lösung ersetzen und so die Versionierung ermöglichen.
+
+    \item[Versionierung] Speicherung mehrerer Stände derselben Folie, sodass man nachvollziehen kann, wie sie sich weiterentwickelt hat. In Similar Slides werden ähnliche Folien dazu nebeneinander und nach Änderungsdatum sortiert abgelegt.
+
+    \item[XML-Struktur] Der innere Aufbau einer .pptx-Datei. Alle Inhalte der Folien wie Text, Graphiken und Bilder sind dort in XML gespeichert und PowerPoint stellt daraus die Folien dar. Similar Slides liest diese Struktur direkt aus, statt die Folien nur optisch zu vergleichen.
 \end{description}

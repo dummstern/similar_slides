@@ -1,0 +1,2386 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+abgabe/
+  sections/
+    uc-tables/
+      01_Use_Case-FILE_UPLOAD.tex
+      02_Use_Case-FOLIEN_ANSEHEN.tex
+      03_Use_Case-FOLIEN_KOPIEREN.tex
+      Use-Case_TEMPLATE.tex
+    kapitel1.tex
+    kapitel2.tex
+    kapitel3.tex
+    kapitel4.tex
+    kapitel5.tex
+    kapitel6.tex
+    kapitel7.tex
+    kapitel8.tex
+    kapitel9.tex
+    Unbenanntes Diagramm.drawio.png
+  src/
+    .$Unbenanntes Diagramm.drawio.bkp
+    Unbenanntes Diagramm.drawio
+    Unbenanntes Diagramm.drawio.png
+  DECKBLATT.tex
+  SWT-WSYYYY-TEAMLEITERNAME-Spec.tex
+records/
+  record_daten/
+    DATEN - RE_D_01 .tex
+    DATEN - RE_D_02.tex
+    DATEN - RE_D_03.tex
+    DATEN - RE_D_04.tex
+    DATEN - RE_D_05.tex
+    DATEN - RE_D_06.tex
+    DATEN - RE_D_07.tex
+    DATEN - RE_D_08.tex
+    DATEN - RE_D_09.tex
+    DATEN - RE_D_10.tex
+    DATEN - RE_D_11.tex
+    DATEN - RE_D_12.tex
+    DATEN - RE_D_13.tex
+    DATEN - RE_D_14.tex
+    DATEN - RE_D_15.tex
+    DATEN - RE_D_16.tex
+    DATEN - RE_D_17.tex
+    DATEN - RE_D_18.tex
+    DATEN - RE_D_19.tex
+    DATEN - RE_D_20.tex
+    DATEN - RE_D_21.tex
+    DATEN - RE_D_22.tex
+    DATEN - RE_D_23.tex
+  record_kompilate/
+    RE_D_01 - Folien nicht verloren gehen.pdf
+    RE_D_02 - Folien nicht verloren gehen.pdf
+    RE_D_03 - Ähnlichkeitsmaß.pdf
+    RE_D_04 - Ähnlichkeitsmaß.pdf
+    RE_D_05 - Folie neu.pdf
+    RE_D_06 - Gewichtung.pdf
+    RE_D_07 - Ähnlichkeitsmaß.pdf
+    RE_D_08 - Gewichtung.pdf
+    RE_D_09 - Repository.pdf
+    RE_D_10 - Folien nebeneinander.pdf
+    RE_D_11 - Identische Folien.pdf
+    RE_D_12 - Zugriff XML Struktur.pdf
+    RE_D_13 - Folien kopieren.pdf
+    RE_D_14 - Objektorientiert.pdf
+    RE_D_15 - Nur pptx Dateien.pdf
+    RE_D_16 - Codelesbarkeit.pdf
+    RE_D_17 - Ähnlichkeitsmaß.pdf
+    RE_D_18 - Folien nebeneinander.pdf
+    RE_D_19 - Identische Folien.pdf
+    RE_D_20 - Zugriff XML Struktur.pdf
+    RE_D_21 - Folien kopieren.pdf
+    RE_D_22 - Objektorientiert.pdf
+    RE_D_23 - Nur pptx Dateien.pdf
+.gitignore
+DATEN - RE_D_01 .tex
+DATEN - RE_D_02.tex
+DATEN - RE_D_03.tex
+DATEN - RE_D_04.tex
+DATEN - RE_D_05.tex
+DATEN - RE_D_06.tex
+DATEN - RE_D_07.tex
+DATEN - RE_D_08.tex
+DATEN - RE_D_09.tex
+DATEN - RE_D_10.tex
+DATEN - RE_D_11.tex
+DATEN - RE_D_12.tex
+DATEN - RE_D_13.tex
+DATEN - RE_D_14.tex
+DATEN - RE_D_15.tex
+DATEN - RE_D_16.tex
+DATEN - RE_D_17.tex
+DATEN - RE_D_18.tex
+DATEN - RE_D_19.tex
+DATEN - RE_D_20.tex
+DATEN - RE_D_21.tex
+DATEN - RE_D_22.tex
+DATEN - RE_D_23.tex
+RE_D_01 - Folien nicht verloren gehen.pdf
+RE_D_02 - Folien nicht verloren gehen.pdf
+RE_D_03 - Ähnlichkeitsmaß.pdf
+RE_D_04 - Ähnlichkeitsmaß.pdf
+RE_D_05 - Folie neu.pdf
+RE_D_06 - Gewichtung.pdf
+RE_D_07 - Ähnlichkeitsmaß.pdf
+RE_D_08 - Gewichtung.pdf
+RE_D_09 - Repository.pdf
+RE_D_10 - Folien nebeneinander.pdf
+RE_D_11 - Identische Folien.pdf
+RE_D_12 - Zugriff XML Struktur.pdf
+RE_D_13 - Folien kopieren.pdf
+RE_D_14 - Objektorientiert.pdf
+RE_D_15 - Nur pptx Dateien.pdf
+RE_D_16 - Codelesbarkeit.pdf
+RE_D_17 - Ähnlichkeitsmaß.pdf
+RE_D_18 - Folien nebeneinander.pdf
+RE_D_19 - Identische Folien.pdf
+RE_D_20 - Zugriff XML Struktur.pdf
+RE_D_21 - Folien kopieren.pdf
+RE_D_22 - Objektorientiert.pdf
+RE_D_23 - Nur pptx Dateien.pdf
+TODO.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="abgabe/sections/uc-tables/01_Use_Case-FILE_UPLOAD.tex">
+\begin{tabularx}{\linewidth}{|p{3.5cm}|X|}
+	\hline
+	\textbf{UC 1}		& \textbf{Foliensätze hochladen} \\ \hline
+	\textbf{Umfeld}			& Similar Slides \\ \hline
+	\textbf{Systemgrenze}	& Similar Slides \\ \hline
+	\textbf{Ebene}			& Hauptaufgabe \\ \hline
+	\textbf{Hauptakteur}	& Dozierende \\ \hline
+	\textbf{Stakeholder}
+        & Dozierende möchten ihre Folien in einem Repository ablegen  \\
+        \hline
+	\textbf{Voraussetzungen}   & Das Repository existiert und hat eine Schaltfläche, mit der neue Dateien hochgeladen werden können \\ \hline
+	\textbf{Garantie}          & Die hochgeladenen Folien gehen nicht verloren\\ \hline
+	\textbf{Erfolgsfall}       & Der Foliensatz wurde in die Software Similar Slides hochgeladen, neue Folien werden neu gespeichert, bereits vorhandene Folien werden nicht gespeichert, Folien, die ähnlich zu bereits vorhandenen Folien sind werden neben diesen gespeichert \\ \hline
+	\textbf{Auslöser}          & Dozierende wählen \glqq neuen Foliensatz hochladen\grqq \\ \hline	
+	\textbf{Hauptszenario}			
+        & 1. Programm öffnet Dateiauswahlfenster\\
+	    & 2. Dozierende wählt eine .pptx-Datei aus\\
+		& 3. Dozierende drückt \glqq hochladen\grqq\\
+		& 4. Programm lädt die Datei hoch \\
+        & 5. Ähnlichkeitsmaß prüft, ob die aktuelle Folie ähnlich zu Folien im Repository ist \\
+        & 6. Folien werden gespeichert, nicht gespeichert oder neben anderen Folien gespeichert \\
+        & 7. Schritt fünf und sechs werden für jede Folie im hochgeladenen Foliensatz wiederholt \\
+        \hline
+	\textbf{Erweiterung}			
+        & 2a. WENN das Format nicht .pptx ist DANN erhält die Dozierende eine Fehlermeldung \\ 
+		& 4a. WENN der Upload aus einem anderen Grund (z.B. Verbindungsprobleme) fehlschlägt DANN erhält die Dozierende eine entsprechende Fehlermeldung \\
+        & 6a. WENN die Folie bereits im Repository enthalten ist DANN wird die Folie nicht gespeichert \\
+        & 6b. WENN die Folie ähnlich zu Folien im Repository ist DANN wird die Folie neben diesen gespeichert \\
+        & 6c. WENN die Folie zu keiner Folie im Repository ähnlich ist DANN wird sie neu gespeichert \\
+        & 7a. WENN keine weiteren Folien mehr geprüft werden können DANN erhält die Dozierende eine bestätigende Meldung \\
+        \hline
+	\textbf{Priorität}     & unverzichtbar \\ \hline
+	\textbf{Technologie}   & File Upload Komponente \\ \hline
+\end{tabularx}
+</file>
+
+<file path="abgabe/sections/uc-tables/02_Use_Case-FOLIEN_ANSEHEN.tex">
+\begin{tabularx}{\linewidth}{|p{3.5cm}|X|}
+	\hline
+	\textbf{UC 2}		& \textbf{Folien ansehen} \\ \hline
+	\textbf{Umfeld}			& Similar Slides \\ \hline
+	\textbf{Systemgrenze}	& Similar Slides \\ \hline
+	\textbf{Ebene}			& Hauptaufgabe \\ \hline
+	\textbf{Hauptakteur}	& Dozierende \\ \hline
+	\textbf{Stakeholder}
+        & Dozierende möchten ihre Folien im Repository ansehen  \\
+        \hline
+	\textbf{Voraussetzungen}   & Das Repository existiert und es können Folien in das Repository hochgeladen werden \\ \hline
+	\textbf{Garantie}          & Einfache und deutliche Darstellung der Folien \\ \hline
+	\textbf{Erfolgsfall}       & Die Folien werden angezeigt \\ \hline
+	\textbf{Auslöser}          & Dozierende öffnet die Software Similar Slides \\ \hline	
+	\textbf{Hauptszenario}			
+		& 1. Das System zeigt die Folien, sortiert nach Seitennummer, an \\
+        \hline
+	\textbf{Erweiterung}			
+        & 1a. WENN keine Foliensätze im Repository enthalten DANN fragt das System, ob ein neuer hochgeladen werden soll \\ 
+		& 1a. WENN Folien als ähnlich zueinander abgespeichert sind DANN werden sie nebeneinandergestellt angezeigt, sortiert nach Änderungsdatum \\
+        \hline
+	\textbf{Priorität}     & unverzichtbar \\ \hline
+	\textbf{Technologie}   & GUI \\ \hline
+\end{tabularx}
+</file>
+
+<file path="abgabe/sections/uc-tables/03_Use_Case-FOLIEN_KOPIEREN.tex">
+\begin{tabularx}{\linewidth}{|p{3.5cm}|X|}
+	\hline
+	\textbf{UC 3}		& \textbf{Einzelne Folien rauskopieren} \\ \hline
+	\textbf{Umfeld}			& Similar Slides \\ \hline
+	\textbf{Systemgrenze}	& Similar Slides \\ \hline
+	\textbf{Ebene}			& Hauptaufgabe \\ \hline
+	\textbf{Hauptakteur}	& Dozierende \\ \hline
+	\textbf{Stakeholder}
+        & Dozierende möchten Folien aus Similar Slides direkt zu PowerPoint kopieren können \\
+        \hline
+	\textbf{Voraussetzungen}   & Die Folien sind sicht- und auswählbar \\ \hline
+	\textbf{Garantie}          & ... \\ \hline
+	\textbf{Erfolgsfall}       & Die Folie befindet sich in der Zwischenablage des Betriebssystems und die Dozierende kann sie in PowerPoint einfügen \\ \hline
+	\textbf{Auslöser}          & Dozierende wählt für eine Folie \glqq kopieren\grqq oder drückt \glqq Strg+C\grqq \\ \hline	
+	\textbf{Hauptszenario}			
+        & 1. Das System lädt die XML-Struktur der ausgewählten Folie \\
+	    & 2. Das System speichert die XML-Struktur in der Zwischenablage \\ 
+        \hline
+	\textbf{Erweiterung}			
+        & 2a. WENN kein Fehler aufgetreten ist DANN erhält die Dozierende eine bestätigende Meldung \\ 
+        \hline
+	\textbf{Priorität}     & unverzichtbar \\ \hline
+	\textbf{Technologie}   & Zwischenablage des Betriebssystems \\ \hline
+\end{tabularx}
+</file>
+
+<file path="abgabe/sections/uc-tables/Use-Case_TEMPLATE.tex">
+\begin{tabularx}{\linewidth}{|p{3.5cm}|X|}
+	\hline
+	\textbf{UC <01>}		& \textbf{<Titel>} \\ \hline
+	\textbf{Umfeld}			& ... \\ \hline
+	\textbf{Systemgrenze}	& ... \\ \hline
+	\textbf{Ebene}			& ... \\ \hline
+	\textbf{Hauptakteur}	& ... \\ \hline
+	\textbf{Stakeholder}
+        & Stakeholder1 möchte ...  \\
+        & Stakeholder2 möchte ... \\
+        & Stakeholder3 möchte ... \\
+        \hline
+	\textbf{Voraussetzungen}   & ... \\ \hline
+	\textbf{Garantie}          & ... \\ \hline
+	\textbf{Erfolgsfall}       & ... \\ \hline
+	\textbf{Auslöser}          & ... \\ \hline	
+	\textbf{Hauptszenario}			
+        & 1. \\
+	    & 2. \\
+		& 3. \\
+		& ... \\
+        \hline
+	\textbf{Erweiterung}			
+        & 1a. WENN ... DANN ... \\ 
+		& 2a. WENN ... DANN ... \\
+        \hline
+	\textbf{Priorität}     & ... \\ \hline
+	\textbf{Technologie}   & ... \\ \hline
+\end{tabularx}
+</file>
+
+<file path="abgabe/sections/kapitel2.tex">
+\section{Rahmenbedingungen und Umfeld}
+
+\subsection{Einschränkungen und Vorgaben}
+Similar Slides soll in einer objektorientierten Programmiersprache entwickelt werden. Ferner soll \textit{ausschließlich} das proprietäre .pptx-Format unterstützen. Die Analyse und der Vergleich des Inhalts der Folien soll über einen Zugriff auf die XML-Struktur einer .pptx-Datei mithilfe von VisualBasic erfolgen. Das Ähnlichkeitsmaß vergleicht die Elemente einer Folie nach der folgenden Priorität: Zuerst der Titel, dann Graphiken und Bilder und zuletzt wird der tatsächliche Textinhalt beachtet.
+
+% Erklären Sie hier, welche Vorgaben der Kunde bezüglich der Umsetzung des Projektes ausgesprochen hat. Wird beispielsweise verlangt, dass ein bestimmtest Framework oder eine Arbeitsweise vorausgesetzt werden? Müssen rechtliche Vorgaben eingehalten werden? Möglicherweise gibt es implizite Einschränkungen, wie eine Internetanbindung, Erreichbarkeit der Software oder die Verwendung von bestimmten Zahlungsdienstleistern.
+
+% Mind. 6 Zeilen wären hier angebracht.
+
+\subsection{Anwender}
+Die Software richtet sich hauptsächlich an den Dozenten einer Veranstaltung und seine wissenschaftlichen Mitarbeiter. Aus dieser Personengruppe sollen besonders diese Angesprochen werden, die eine solide Basis an Office/PowerPoint-Erfahung vorzuweisen haben, aber wenig Zeit bei der Vorlesungs- und Übungsvorbereitung haben. 
+
+% Beschreiben Sie hier die Mitglieder Ihrer Zielgruppe. Richtet sich die Software an Schüler, Studenten oder vielleicht Professoren? Beschreiben Sie für jedes Mitglied der Zielgruppe welche Charakteristiken diese ausmachen und wie dies die Nutzung des Endprodukts beeinflusst. Richtet sich beispielsweise Ihre Software an ältere Menschen könnte dies die Computerkompetenzen oder die Erkennung von kleinen Details auf einem Bildschirm beeinflussen.
+
+% Mind. 6 Zeilen wären hier angebracht.
+
+\subsection{Schnittstellen und angrenzende Systeme} 
+Similar Slides muss mit dem PowerPoint-Programm interagieren, um das gezielte Einfügen einzelner Folien zu ermöglichen. Außerdem muss die Software den XML-Unterbau einer .pptx-Datei ausgelesen und analysiert können. Zuletzt muss auch noch auf ein zentrales Repository mit Lese- und Schreibvorgängen zugregriffen werden. 
+
+% Nennen und erläutern Sie hier die verschiedenen Systeme / Libraries, die mit Ihrem Projekt interagieren müssen. Beipsielsweise verschiedene Drittanbieter, die Services wie Zahlungsabwicklung bereitstellen oder APIs, über die Sie Informationen beziehen oder Befehle ausführen müssen.
+</file>
+
+<file path="abgabe/sections/kapitel5.tex">
+\section{Hinweise zur Umsetzung}
+
+% Hier sollen alle weiteren, wichtigen Angaben stehen, wie zum Beispiel: Oberflächen-Mockups. Bitte unbedingt mit kurzer Erläuterung, was man da sieht und was Sie mit dem Mockup ausdrücken wollen!
+
+% Sie können hier auch noch ganz andere Sachen einbauen, die Sie für wichtig halten. Das Dokument soll aber nicht unnötig aufgebläht werden. Kopieren Sie nicht irgendwelche allgemeinen Texte hinein.
+</file>
+
+<file path="abgabe/sections/kapitel8.tex">
+\section{Glossar}
+
+% Beschreiben Sie hier alle möglichen Fach- oder Domänenbegriffe, damit alle Stakeholder die Spezifikation nachvollziehen können.
+
+\begin{description}
+    \item[KEYWORD] DESCRIPTION
+\end{description}
+</file>
+
+<file path="abgabe/sections/kapitel9.tex">
+\section{Abnahme-Testfälle}
+</file>
+
+<file path="abgabe/DECKBLATT.tex">
+% Geben Sie Ihrem Projekt einen Namen und füllen Sie aus, an welchem Datum Sie die Spezifikation einreichen.
+\def \projectName {Similar Slides}
+\def \submissionDate{28.11.2026}
+
+% Hier muss der Teamleiter eingetragen werden. NUR Teamleiter laden am Ende die fertige PDF zur Abgabe hoch.
+\defProjectLead{Niklas}{Kaesehagen}
+
+% Hier bitte die übrigen Entiwckler/innen eintragen. Wenn weniger als 5, die übrigen einfach leer lassen.
+\defDeveloperZero{Quentin}{Becker}
+\defDeveloperOne{VORNAME}{NACHNAME}
+\defDeveloperTwo{}{}
+\defDeveloperThree{}{}
+
+% Grundsätzliche sollte es einen Customer Proxy geben und der Rest sind Entwickler/innen. Wenn Sie OneTutor als Customer Proxy verwenden, tragen Sie alle Mitglieder als Entwickler/in ein.
+\def \roleDeveloperZero{Entwickler*in}
+\def \roleDeveloperOne{Entwickler*in}
+\def \roleDeveloperTwo{}
+\def \roleDeveloperThree{}
+
+% ---- HINWEIS ----
+% Datum und Unterschrift des Kunden sowie die Bewertung erfolgen durch Ihren Tutor.
+</file>
+
+<file path="abgabe/SWT-WSYYYY-TEAMLEITERNAME-Spec.tex">
+% ACHTUNG !!!!!!
+% In diesem Dokument müssen Sie keine Anpassungen vornehmen. Nutzen Sie die DECKBLATT.tex um das Deckblatt auszufüllen!
+
+\documentclass[a4paper, 12pt]{article}
+\usepackage[ngerman]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[top=2.5cm, bottom=2cm, left=2cm, right=2cm]{geometry}
+\usepackage{fancyhdr}
+
+\newcommand*{\defProjectLead}[2]{\def \projectLeadFirstname {#1} \def \projectLeadSurname {#2}}
+\newcommand*{\defDeveloperZero}[2]{\def \developerZeroFirstname {#1} \def \developerZeroSurname {#2}}
+\newcommand*{\defDeveloperOne}[2]{\def \developerOneFirstname {#1} \def \developerOneSurname {#2}}
+\newcommand*{\defDeveloperTwo}[2]{\def \developerTwoFirstname {#1} \def \developerTwoSurname {#2}}
+\newcommand*{\defDeveloperThree}[2]{\def \developerThreeFirstname {#1} \def \developerThreeSurname {#2}}
+
+\input{DECKBLATT}
+
+\newcommand*{\swtdate}[0]{\the\year/\the\numexpr\year+1}
+\newcommand*{\swtdateshort}[0]{\the\year}
+
+\setlength{\headheight}{14.5pt}
+
+% header style
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\thepage}
+\lhead{\textit{SWT \swtdate}}
+\chead{\textit{\projectName}}
+
+% pdf options
+\hypersetup{
+	pdfauthor = {Gruppe \projectName},
+	pdftitle = {Spezifikation \projectName},
+	pdfsubject = {Softwareprojekt},
+	pdfcreator = {VORNAME NACHNAME}}
+
+% command to add the signateure-fields
+\newcommand*{\SignatureAndDate}[2]{%
+    #2
+    \par\noindent\makebox[\linewidth]{\hrulefill}%
+    \par\noindent\makebox[\linewidth][l]{#1}%
+}%
+
+% command to add a TODO Line
+\newcommand*{\todo}[1]{\textbf{\textcolor{red}{TODO: #1}\\}}
+
+\definecolor{lightlightgray}{RGB}{222,222,222}
+
+\begin{document}
+	\thispagestyle{empty} % no header on first page
+	\begin{center}
+		{\Huge Softwaretechnik Wintersemester \swtdate}\\[.35cm]
+		{\large am Fachgebiet Software Engineering, Leibniz Universität Hannover}\\[.1cm]
+	\end{center}
+	\begin{center}
+	\colorbox{lightlightgray}{
+		\begin{minipage}{\linewidth}
+			\begin{center}
+				\vspace{0.2cm}
+				{\Huge Spezifikation}\\[.1cm]
+				{\Huge \projectName}\\[.3cm]
+				\texttt{SWT-WS\swtdateshort{}-{\projectLeadSurname}-Spec.pdf}
+				\vspace{0.2cm}
+			\end{center}
+		\end{minipage}
+	}
+	\end{center}
+	\textbf{Vorgelegt}\\
+		\hspace*{1cm}am \submissionDate \\
+		\hspace*{1cm}von \projectName\\[0.2cm]
+	\textbf{Ausführende:}
+		\begin{center}
+			\begin{tabular}{|l|l|l|}
+				\hline
+				\textit{Nachname} 		& \textit{Vorname}          & \textit{Rolle} \\ \hline\hline
+				\projectLeadSurname		& \projectLeadFirstname		& Teamleiter/in\\ \hline
+				\developerZeroSurname	& \developerZeroFirstname	& \roleDeveloperZero\\ \hline
+				\developerOneSurname	& \developerOneFirstname	& \roleDeveloperOne\\ \hline
+				\developerTwoSurname	& \developerTwoFirstname	& \roleDeveloperTwo\\ \hline
+				\developerThreeSurname	& \developerThreeFirstname	& \roleDeveloperThree\\ \hline
+			\end{tabular}
+		\end{center}
+		\vspace{0.3cm}
+	\textbf{Das Dokument enthält}\\[0.1cm]
+		\hspace*{1cm}$\boxtimes$ Die Anforderungen aus Kundensicht (User Requirements)\\[0.1cm]
+		\hspace*{1cm}$\boxtimes$ Anforderungen, wie das zu System zu gestalten ist (System Requirements)\\[1cm]
+	\SignatureAndDate{Datum, Unterschrift des Projektleiters, auch für die anderen Projektangehörigen}{\submissionDate}\\[0.3cm]
+	\textbf{Kunden-Bewertung}\\[0.4cm]
+		Der Kunde \underline{~~~~~~~~~~~~~~~~~~~~}, bestätigt mit seiner Unterschrift, diese Anforderungsspezifikation erhalten, geprüft und für inhaltlich $\square$ \textbf{in Ordnung} \textbar~ $\square$ \textbf{weitgehend in Ordnung} \textbar ~ $\square$ \textbf{deutlich zu verbessernd} \textbar ~ $\square$ \textbf{nicht akzeptabel} befunden zu haben.\\[1cm]
+	\SignatureAndDate{Datum, Unterschrift des Kunden; evtl. Vermerk.}{}
+
+	\pagebreak
+	\tableofcontents
+	\pagebreak
+
+	\raggedright
+
+	\input{sections/kapitel1}
+	\pagebreak
+	\input{sections/kapitel2}
+	\pagebreak
+	\input{sections/kapitel3}
+	\pagebreak
+	\input{sections/kapitel4}
+	\pagebreak
+	\input{sections/kapitel5}
+	\pagebreak
+	\input{sections/kapitel6}
+	\pagebreak
+	\input{sections/kapitel7}
+	\pagebreak
+	\input{sections/kapitel8}
+	\pagebreak
+	\input{sections/kapitel9}
+
+\end{document}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_01 .tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {1}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {2}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Folien dürfen nicht ”gefressen” werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn Folien in das Repository hochgeladen werden, entscheidet die Software Similar Slides, ob die Folie
+einzeln, neben ähnlichen, sich bereits im Repository befindlichen Folien, oder nicht gespeichert werden soll. Dabei darf es nicht passieren, dass eine Folie, die einzigartig ist, fälschlicherweise verworfen wird, obwohl sie sich noch nicht im Repository befindet.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Ähnlichkeitsmaß muss genau erkennen können, ob eine Folie im Repository enthalten ist oder nicht und eine Folie nur nicht speichern, wenn sicher ist, dass sie sich genau so bereits im Repository befindet.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_02.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {2}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {1}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Folien dürfen beim Hochladen nicht verloren gehen}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn Folien in das Repository hochgeladen werden, entscheidet die Software Similar Slides, ob die Folie
+einzeln, neben ähnlichen, sich bereits im Repository befindlichen Folien, oder nicht gespeichert werden soll. Dabei darf es nicht passieren, dass eine Folie fälschlicherweise nicht gespeichert wird, obwohl sie noch nicht im Repository enthalten ist. Passiert dies doch hat das für die Dozierenden zur Folge, dass sie die Folie entweder
+lange suchen oder ganz neu erstellen müssen, falls sie nicht mehr auffindbar ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System darf nur Folien, bei denen es sich sicher ist, dass sie genau so bereits im Repository vorhanden
+sind, nicht speichern. Alle anderen müssen gespeichert werden. Dabei ist es verkraftbar, wenn das System versehentlich identische Folien doppelt speichert, es dürfen nur in keinem Fall Folien verloren gehen.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_03.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {3}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {4}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können, ob die Folien jeweils bereits im Repository enthalten sind, ob sich ähnliche Folien im Repository befinden oder ob es eine ganz neue Folie ist. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die Ähnlichkeit jeder Folie nach folgender Hierarchie: Erst wird auf den Titel geguckt, dann auf Graphiken und Bilder, zuletzt auf den Text. Ab welchem Ähnlichkeitsmaß zwei Folien als ähnlich gelten ist nicht fest vorgegeben und soll während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_04.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {4}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {6, 7}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {3}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können,
+ob die Folien jeweils bereits im Repository enthalten sind oder ob sich ähnliche Folien im Repository befinden. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository. Dabei liegt die Priorität zunächst beim Text der Folien, danach beim Titel der Folien und zuletzt bei möglichen Graphiken und Bildern. Ab welchem Ähnlichkeitsmaß zwei Folien als ähnlich gelten ist nicht fest vorgegeben und soll während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_05.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {5}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss erkennen können, dass eine Folie neu ist}
+
+% Kontext der Anforderung
+\def \requirementContext {Dieser Record hängt mit Record 4 zusammen. Stellt das Ähnlichkeitsmaß keine Ähnlichkeit fest, so muss die Folie einzeln gespeichert werden, weil sonst keine geordnete Speicherung der Folien im Repository möglich ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System wird durch dieses Feature in der Lage sein, auch neue Folien abzuspeichern. Ab welchem Ergebnis des Ähnlichkeitsmaßes eine Folie als neu gilt ist nicht fest definiert und muss während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_06.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {6}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {8}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {4}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Die Gewichtung von Titel, Text und Graphiken im Ähnlichkeitsmaß}
+
+% Kontext der Anforderung
+\def \requirementContext {Das Ähnlichkeitsmaß muss anhand der Ähnlichkeit von Titel, Text und Graphiken entscheiden können, ob zwei Folien ähnlich zueinander sind. Dabei trägt der Text mehr Gewicht als der Titel, der wiederum mehr gewicht trägt als die Graphiken. Diese Gewichtung liegt daran, dass die inhaltliche Aussage einer Folie in erste Linie am Text und danach am Titel hängt und Graphiken gleich bleiben können, obwohl sich die eigentliche Botschaft schon geändert hat.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Durch diese Gewichtung kann das Ähnlichkeitsmaß präziser entscheiden, ob Folien ähnlich zueinander sind. }
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_07.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {7}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {17}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {4}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können,
+ob die Folien jeweils bereits im Repository enthalten sind oder ob sich ähnliche Folien im Repository befinden. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository. Die Gewichtung dieser Prüfung ist in Record 6 beschrieben. }
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_08.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {8}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {6}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Titel, Text und Graphiken sollen im Ähnlichkeitsmaß verschieden gewichtet werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Das Ähnlichkeitsmaß hat noch keine Möglichkeit um zu erkennen, wie ähnlich sich zwei Folien inhaltlich sind. Die verschiedene Gewichtung von Text, Titel und Graphiken soll dabei helfen und liegt daran, dass die inhaltliche Aussage einer Folie in erster Linie am Text und danach am Titel hängt und Graphiken gleich bleiben können, obwohl sich die eigentliche Botschaft schon geändert hat.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Ähnlichkeitsmaß muss anhand der Ähnlichkeit von Titel, Text und Graphiken entscheiden können, ob zwei Folien ähnlich zueinander sind. Gewünscht ist, dass der Text am höchsten gewichtet ist, gefolgt vom Titel und zuletzt von den Graphiken. Durch diese Gewichtung soll das Ähnlichkeitsmaß entscheiden können, ob Folien ähnlich zueinander sind und die Software weiß dadurch, ob Folien neu oder neben alten gespeichert werden müssen. Ab welchem Ähnlichkeitsmaß Folien als ähnlich gelten, ist offen und wird in der Entwicklung erarbeitet. }
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_09.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {9}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Es muss ein Repository geben, in das Foliensätze hochgeladen werden können}
+
+% Kontext der Anforderung
+\def \requirementContext {Die Folien werden zur Zeit in verschiedenen Foliensätzen, meist lokal, gespeichert und es ist schwierig einzelne Folien in hunderten bis tausenden anderen Folien wiederzufinden. Diese Suche ist sehr zeitaufwendig und erfordert, dass man sich daran erinnert, wo eine bestimmte Folie ungefähr zu finden ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Es soll möglich sein, Foliensätze in das Repository hochzuladen, um sie dort organisiert zu speichern und mehr Übersicht zu bieten. Dazu soll das Repository außerdem durch in anderen Records beschriebene Funktionen ergänzt werden, die z.B. ermöglichen, dass identische Folien nicht doppelt gespeichert werden.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_10.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {10}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {10}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {In der Arbeit der Dozierenden kommt es häufig vor, dass ein und dieselbe Folie immer wieder weiterentwickelt wird. In der aktuellen Speicherung der Folien in Foliensätzen ist es schwierig nachzuvollziehen, wie sich eine Folie weiterentwickelt, weil die Folien auf verschiedene Dateien verstreut sind. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Repository soll in der Lage sein, ähnliche Folien nebeneinander gestellt zu speichern, um einen Überblick darüber zu bieten, wie sich eine Folie mit der Zeit weiterentwickelt. Ob zwei Folien ähnlich zueinander sind, bestimmt das in anderen Records beschriebene Ähnlichkeitsmaß.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_11.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {11}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {19}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Identische Folien sollen nicht gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Während der Entwickung der Folien kann es vorkommen, dass zwei Tutor*innen die selbe Änderung vornehmen oder man versucht eine bereits vorhandene Version der Folien erneut hochzuladen. Damit das Repo übersichtlich bleibt sollen komplett identische Versionen nicht gespeichert werden.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Mit dem implementierten Ähnlichkeitsmaß wird die Ähnlichkeit bestimmt. Ist diese Ähnlichkeit maximal, so wird die Folie, die versucht wurde hochzuladen, mit einem Vermerk auf die bereits existierende, nicht ins Repo übernommen.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_12.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {12}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {20}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Mit VisualBasic auf die XML Struktur der .pptx Dateien zugreifen}
+
+% Kontext der Anforderung
+\def \requirementContext {Alle Formate der Microsoft Office Suite basieren auf einem zugrundeliegenden XML-Dokument. In diesem werden die Textabschnitte, Graphiken und Bilder gespeichert. Die Office-Programme interpretieren diesen Inhalt dann zu einem Dokument.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides kann direkt auf die innere Struktur der Präsentation zugreifen und muss keine rein visuelle Analyse von außen durchführen. Mit der Schnittstelle zwischen unserem Programm und XML ist unsere Einschätzung und Berechnung der Ähnlichkeit präziser, schneller und verlässlicher.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_13.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {13}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {21}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Einzelne Folien aus dem Repository nach PowerPoint kopieren}
+
+% Kontext der Anforderung
+\def \requirementContext {Beim Entwickeln neuer Folien ist es vorteilhaft, wenn man die Möglichkeit hat alte und neue Versionen von einzelnen Slides zu einer neuen zusammenzufügen. Durch Trial-and-Error oder eine Befragung ist man eventuell zu dem Schluss gekommen, dass eine vorherige Version der Folie z.B. verständlicher ist und so ist es möglich diese direk in den aktuellsten Foliensatz zu integrieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Daraus folgt, dass Similar Slides eine direkte Schnittstelle mit PowerPoint haben muss und nicht ein simples Dateien-Versionierungs-Programm sein kann. Allerdings vereinfacht dieses Feature die Bedienung, insbesondere im Kontext der Vereinigung zweier unterschiedlicher Folienversionen.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_14.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {14}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {22}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides in einer objektorientierten Programmiersprache}
+
+% Kontext der Anforderung
+\def \requirementContext {Verwendet man OOP in der Entwicklung, so ist der Code (insbesondere die Ähnlichkeitslogik) gut strukturiert, modular und für zukünftige Entwickler*innen einfach zu warten und anzupassen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Menge der sinnvoll nutzbaren Sprachen, die benutzt werden könnten, um Similar Slides zu entwickeln, verkleinert sich auf Java, C++, Kotlin u.a.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_15.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {15}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Vorgeschlagen}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ausschließlich .pptx-Dateien unterstützen}
+
+% Kontext der Anforderung
+\def \requirementContext {Präsentations-Folien können in vielen unterschiedlichen Datei-Formaten (.pptx, .odp, .pdf, etc.) vorliegen. Diese alle zu unterstützen ist teilweise unmöglich (.pdf) oder würde erschwerende Konsequenzen mit sich bringen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Personen die Microsoft Alternativen (LibreOffice u.a.) benutzen und tendenziell die OpenDocument-Formate wählen würden, werden benachteiligt und gezwungen, das weniger gut unterstützte .pptx-Format zu verwenden. Für die Software vereinfacht diese Einschränkung jedoch die Entwicklung und Wartung, da auf weniger Edge-Cases und Format-Eigenheiten Rücksicht genommen werden muss.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_16.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {16}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Vorgeschlagen}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Der Code, besonders die Ähnlichkeitslogik, sollte gut lesbar und anpassbar sein}
+
+% Kontext der Anforderung
+\def \requirementContext {Es gibt Teile in der Software, die nach Abschluss dieses Projekts möglicherweise erneut angepasst werden müssen, weil sie noch nicht fest definiert sind. Ein Beispiel dafür ist die Genauigkeit des Ähnlichkeitsmaßes.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Der Code sollte, besonders im Bereich des Ähnlichkeitsmaßes, gut lesbar und ausreichend kommentiert sein, damit er später leicht angepasst werden kann. }
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_17.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {17}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {7}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, entscheidet Similar Slides für jede Folie, ob und wie sie gespeichert wird. Kann dies nicht unterschieden werden, so entsteht kein organisierter Foliensatz mit Versionierung für jede Folie. Diese Speicherung würde sich nicht von der aktuellen Speicherung der Foliensätze unterscheiden und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository mit einem Ähnlichkeitsmaß. Dieses soll die verschiedenen Bestandteile der Folien verschieden Gewichten, was in einem anderen Record genauer beschrieben wurde. }
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_18.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {18}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {10}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {In der Arbeit der Dozierenden kommt es häufig vor, dass ein und dieselbe Folie immer wieder weiterentwickelt wird. In der aktuellen Speicherung der Folien in Foliensätzen ist es schwierig nachzuvollziehen, wie sich eine Folie weiterentwickelt, weil die Folien auf verschiedene Dateien verstreut sind. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Repository soll in der Lage sein, ähnliche Folien nebeneinander gestellt zu speichern, um einen Überblick darüber zu bieten, wie sich eine Folie mit der Zeit weiterentwickelt. Um diese Entwicklung chronologisch darzustellen, sollen die Folien nach Änderungsdatum sortiert sein. Ob zwei Folien ähnlich zueinander sind, bestimmt das in anderen Records beschriebene Ähnlichkeitsmaß.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_19.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {19}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {11}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Identische Folien sollen nicht gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Während der Entwickung der Folien kann es vorkommen, dass zwei Tutor*innen die selbe Änderung vornehmen oder man versucht eine bereits vorhandene Version der Folien erneut hochzuladen. Damit das Repository übersichtlich bleibt sollen komplett identische Versionen nicht gespeichert werden.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Ist die XML-Struktur zweier Folien identisch, so wird die, die neu hochgeladen werden soll nicht hochgeladen. Für diese Prüfung ist es nicht nötig das Ähnlichkeitsmaß zu verwenden.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_20.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {20}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {12}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Es soll auf die XML Struktur der .pptx Dateien zugegriffen werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Alle Formate der Microsoft Office Suite basieren auf einem zugrundeliegenden XML-Dokument. In diesem werden die Textabschnitte, Graphiken und Bilder gespeichert. Die Office-Programme interpretieren diesen Inhalt dann zu einem Dokument. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides soll direkt auf die innere Struktur der Präsentation zugreifen und keine rein visuelle Analyse von außen durchführen. Eine Möglichkeit, um auf diese XML-Struktur zuzugreifen ist die Sprache Visual Basic.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_21.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {21}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {13}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Einzelne Folien sollten aus dem Repository zu PowerPoint kopiert werden können}
+
+% Kontext der Anforderung
+\def \requirementContext {Similar Slides kann bisher Folien organisiert speichern, am präsentesten ist für die Dozierenden jedoch, die gefundenen guten Folien auch direkt wiederverwenden zu können. Ohne diese Funktionalität hat es keinen Nutzen die Folien in einem Repo zu speichern.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Software soll über eine Funktionalität verfügen, mit der einzelne Folien, etwa mit ”Strg+C”, aus dem Repository rauskopiert werden können, um sie direkt in PowerPoint einzufügen.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_22.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {22}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {14}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides soll in einer objektorientierten Programmiersprache implementiert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Verwendet man OOP in der Entwicklung, so ist der Code (insbesondere die Ähnlichkeitslogik) gut strukturiert, modular und für zukünftige Entwickler*innen einfach zu warten und anzupassen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Menge der sinnvoll nutzbaren Sprachen, die benutzt werden könnten, um Similar Slides zu entwickeln, verkleinert sich auf Java, C++, Kotlin u.a.}
+</file>
+
+<file path="records/record_daten/DATEN - RE_D_23.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {23}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {15}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides soll ausschließlich .pptx-Dateien unterstützen}
+
+% Kontext der Anforderung
+\def \requirementContext {Die Dozierenden von SWT nutzen als Format für ihre Präsentationsfolien hauptsächlich PowerPoints .pptx. Außerdem ist es vergleichsweise einfach auf die Struktur von .pptx-Dateien zuzugreifen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides soll nur das Format .pptx unterstützen. Diese Einschränkung vereinfacht die Entwicklung und Wartung, da auf weniger Edge-Cases und Format-Eigenheiten Rücksicht genommen werden muss.}
+</file>
+
+<file path="DATEN - RE_D_01 .tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {1}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {2}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Folien dürfen nicht ”gefressen” werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn Folien in das Repository hochgeladen werden, entscheidet die Software Similar Slides, ob die Folie
+einzeln, neben ähnlichen, sich bereits im Repository befindlichen Folien, oder nicht gespeichert werden soll. Dabei darf es nicht passieren, dass eine Folie, die einzigartig ist, fälschlicherweise verworfen wird, obwohl sie sich noch nicht im Repository befindet.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Ähnlichkeitsmaß muss genau erkennen können, ob eine Folie im Repository enthalten ist oder nicht und eine Folie nur nicht speichern, wenn sicher ist, dass sie sich genau so bereits im Repository befindet.}
+</file>
+
+<file path="DATEN - RE_D_03.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {3}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {4}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können, ob die Folien jeweils bereits im Repository enthalten sind, ob sich ähnliche Folien im Repository befinden oder ob es eine ganz neue Folie ist. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die Ähnlichkeit jeder Folie nach folgender Hierarchie: Erst wird auf den Titel geguckt, dann auf Graphiken und Bilder, zuletzt auf den Text. Ab welchem Ähnlichkeitsmaß zwei Folien als ähnlich gelten ist nicht fest vorgegeben und soll während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="DATEN - RE_D_04.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {4}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {6, 7}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {3}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können,
+ob die Folien jeweils bereits im Repository enthalten sind oder ob sich ähnliche Folien im Repository befinden. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository. Dabei liegt die Priorität zunächst beim Text der Folien, danach beim Titel der Folien und zuletzt bei möglichen Graphiken und Bildern. Ab welchem Ähnlichkeitsmaß zwei Folien als ähnlich gelten ist nicht fest vorgegeben und soll während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="DATEN - RE_D_06.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {6}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {8}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {4}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Die Gewichtung von Titel, Text und Graphiken im Ähnlichkeitsmaß}
+
+% Kontext der Anforderung
+\def \requirementContext {Das Ähnlichkeitsmaß muss anhand der Ähnlichkeit von Titel, Text und Graphiken entscheiden können, ob zwei Folien ähnlich zueinander sind. Dabei trägt der Text mehr Gewicht als der Titel, der wiederum mehr gewicht trägt als die Graphiken. Diese Gewichtung liegt daran, dass die inhaltliche Aussage einer Folie in erste Linie am Text und danach am Titel hängt und Graphiken gleich bleiben können, obwohl sich die eigentliche Botschaft schon geändert hat.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Durch diese Gewichtung kann das Ähnlichkeitsmaß präziser entscheiden, ob Folien ähnlich zueinander sind. }
+</file>
+
+<file path="DATEN - RE_D_16.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {16}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Vorgeschlagen}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Der Code, besonders die Ähnlichkeitslogik, sollte gut lesbar und anpassbar sein}
+
+% Kontext der Anforderung
+\def \requirementContext {Es gibt Teile in der Software, die nach Abschluss dieses Projekts möglicherweise erneut angepasst werden müssen, weil sie noch nicht fest definiert sind. Ein Beispiel dafür ist die Genauigkeit des Ähnlichkeitsmaßes.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Der Code sollte, besonders im Bereich des Ähnlichkeitsmaßes, gut lesbar und ausreichend kommentiert sein, damit er später leicht angepasst werden kann. }
+</file>
+
+<file path="DATEN - RE_D_18.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {18}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {10}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {In der Arbeit der Dozierenden kommt es häufig vor, dass ein und dieselbe Folie immer wieder weiterentwickelt wird. In der aktuellen Speicherung der Folien in Foliensätzen ist es schwierig nachzuvollziehen, wie sich eine Folie weiterentwickelt, weil die Folien auf verschiedene Dateien verstreut sind. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Repository soll in der Lage sein, ähnliche Folien nebeneinander gestellt zu speichern, um einen Überblick darüber zu bieten, wie sich eine Folie mit der Zeit weiterentwickelt. Um diese Entwicklung chronologisch darzustellen, sollen die Folien nach Änderungsdatum sortiert sein. Ob zwei Folien ähnlich zueinander sind, bestimmt das in anderen Records beschriebene Ähnlichkeitsmaß.}
+</file>
+
+<file path="DATEN - RE_D_19.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {19}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {11}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Identische Folien sollen nicht gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Während der Entwickung der Folien kann es vorkommen, dass zwei Tutor*innen die selbe Änderung vornehmen oder man versucht eine bereits vorhandene Version der Folien erneut hochzuladen. Damit das Repository übersichtlich bleibt sollen komplett identische Versionen nicht gespeichert werden.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Ist die XML-Struktur zweier Folien identisch, so wird die, die neu hochgeladen werden soll nicht hochgeladen. Für diese Prüfung ist es nicht nötig das Ähnlichkeitsmaß zu verwenden.}
+</file>
+
+<file path="DATEN - RE_D_20.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {20}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {12}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Es soll auf die XML Struktur der .pptx Dateien zugegriffen werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Alle Formate der Microsoft Office Suite basieren auf einem zugrundeliegenden XML-Dokument. In diesem werden die Textabschnitte, Graphiken und Bilder gespeichert. Die Office-Programme interpretieren diesen Inhalt dann zu einem Dokument. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides soll direkt auf die innere Struktur der Präsentation zugreifen und keine rein visuelle Analyse von außen durchführen. Eine Möglichkeit, um auf diese XML-Struktur zuzugreifen ist die Sprache Visual Basic.}
+</file>
+
+<file path="DATEN - RE_D_21.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {21}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {13}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Einzelne Folien sollten aus dem Repository zu PowerPoint kopiert werden können}
+
+% Kontext der Anforderung
+\def \requirementContext {Similar Slides kann bisher Folien organisiert speichern, am präsentesten ist für die Dozierenden jedoch, die gefundenen guten Folien auch direkt wiederverwenden zu können. Ohne diese Funktionalität hat es keinen Nutzen die Folien in einem Repo zu speichern.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Software soll über eine Funktionalität verfügen, mit der einzelne Folien, etwa mit ”Strg+C”, aus dem Repository rauskopiert werden können, um sie direkt in PowerPoint einzufügen.}
+</file>
+
+<file path="DATEN - RE_D_22.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {22}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {14}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides soll in einer objektorientierten Programmiersprache implementiert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Verwendet man OOP in der Entwicklung, so ist der Code (insbesondere die Ähnlichkeitslogik) gut strukturiert, modular und für zukünftige Entwickler*innen einfach zu warten und anzupassen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Menge der sinnvoll nutzbaren Sprachen, die benutzt werden könnten, um Similar Slides zu entwickeln, verkleinert sich auf Java, C++, Kotlin u.a.}
+</file>
+
+<file path="DATEN - RE_D_23.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {23}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {28.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker, Niklas Käsehagen}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {15}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides soll ausschließlich .pptx-Dateien unterstützen}
+
+% Kontext der Anforderung
+\def \requirementContext {Die Dozierenden von SWT nutzen als Format für ihre Präsentationsfolien hauptsächlich PowerPoints .pptx. Außerdem ist es vergleichsweise einfach auf die Struktur von .pptx-Dateien zuzugreifen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides soll nur das Format .pptx unterstützen. Diese Einschränkung vereinfacht die Entwicklung und Wartung, da auf weniger Edge-Cases und Format-Eigenheiten Rücksicht genommen werden muss.}
+</file>
+
+<file path="abgabe/sections/kapitel1.tex">
+\section{Mission des Projekts}
+
+\subsection{Erläuterung des zu lösenden Problems}
+In jedem Veranstaltungszyklus entstehen hunderte neue Folien,  die ständig angepasst, optimiert und verändet werden. Dort den Überblick zu behalten und effektiv zu arbeiten gestaltet sich häufig als schwierig und erschwert den stressigen Vorlesungsbetrieb weiter.
+Die Lösung dafür ist \textbf{Similar Slides}, ein zentrales Repository in dem alle Versionen einer bestimmten .pptx-Datei gesammelt, sortiert und versioniert werden. So kann sichergestellt werden, dass alle Mitarbeitenden einer Veranstaltung immer Zugriff auf die neuste und vergangene Versionen der Folien haben und sich die Unteschiede dieser schnell und klar erkennen lassen.
+% Beschreiben Sie in diesem Paragraphen, welche Probleme durch das Projekt gelöst werden sollen. Dies dient als eine erste Einleitung und soll den Lesern ein Grundverständnis von Zweck und Einsatz der Software vermitteln. Einleitungen wie diese schreiben sich am besten, wenn bereits alle anderen Kapitel fertiggestellt wurden, da es sich hierbei um eine leicht vertändliche und kurze Zusammenfassung der folgenden Kapitel handeln soll. Orientieren Sie sich für diesen Abschnitt grob an folgender Struktur:
+
+%   1. Wie heißt das Projekt
+%   2. Beschreiben Sie das Problem (Welches Problem? Wann tritt es auf? In welchem Kontext?)
+%   3. Beschreiben Sie, wie das Projekt das Problem lösen soll
+%   4. Nennen Sie die möglichen Zielgruppen und wie diese von der fertigen Software beeinflusst werden
+
+% Ca. 9-12 Zeilen Text wären hier angebracht.
+
+\subsection{Wünsche und Prioritäten des Kunden}
+	Es folgen die Wünsche des Kunden, nach absteigender Priorität geordnet:
+	\begin{enumerate}
+		\item Es muss eine Repository geben, in das die Foliensätze hochgeladen werden können
+        \item Es sollen keine Folien verloren gehen
+        \item Foliensätze, die genau so wie gespeichert erneut hochgeladen werden, sollen nicht gespeichert werden
+        \item Leicht veränderte Folien sollen nebeneinander gestellt und nach Änderungsdatum sortiert gespeichert werden
+        \item Einzelne Folien sollen aus dem Repo in PowerPoint hineinkopiert werden können
+        \item Im Repo sollen kleiner Behälter angelegt werden können, in denen Mitarbeitende ihre Folien hochladen können
+        \item Die Ähnlichkeit der Folien soll mit einem Ähnlichkeitsmaß gemessen werden
+	\end{enumerate}
+
+% nur funktionale anforderungen oder alle?
+
+% Listen Sie hier die vom Kunden genannten Wünsche zum Endprodukt auf und geben Sie an, wie wichtig dem Kunden die verschiedenen Wünsche sind. Eine Sortierung würde sich hier anbieten.
+
+\subsection{Domänenbeschreibung}
+
+Similar Slides ist hauptsächlich auf den Lehrbetrieb einer Hochschule oder Universität ausgelegt. Dort soll es im Veranstaltungs- beziehungsweise Vorlesungsbetrieb unter Microsoft Windows in Kombination mit der PowerPoint Software eingesetzt werden. Dies geschieht während der Ausarbeitung der Folien, also in der Vorbereitung auf die tatsächliche Präsentation. 
+
+% Erläutern Sie, in welcher Domäne das Endprodukt eingesetzt wird. Dazu gehören der Anwendungskontext (wo wird die Software eingesetzt? Z.B. auf dem Hochschulinformationstag) und der technische Kontext (Auf welchen Geräten läuft die Software? Z.B. Mobil, Tablet, Server). Gehen Sie entsprechend darauf ein, welche Effekte die Umgebung auf die Anwendung der Software haben könnte (Lichtverhältnisse, Textgröße, etc.)
+
+% Ca. 8 Zeilen Text wären hier angebracht.
+	
+\subsection{Maßnahmen zur Anforderungsanalyse}
+Zur Erhebung der Spezifikationen wurde das Video des Kundeninterviews auf dessen Anforderungen untersucht, die wir in eine Tabelle eingetragen haben. Anschließend wurden diese in Decision Records festgehalten. Alle offenen Fragen wurden mithilfe des Customer-Proxys geklärt und die Decision Records entsprechend aktualisiert. Nach ausreichender Diskussion und überlegung wurden die Records validiert. 
+
+% Bitte einfügen: Welche Mockups, Überlegungen, Prototypen wurden erstellt, um die Anforderungen zu erheben? Jeweils nur sehr kurz erläutern, wozu sie dienten, was dabei herausgekommen ist. Sie müssen an dieser Stelle KEINE Mockups etc. erstellen. Überlegen Sie sich, welche Maßnahmen HÄTTEN ergriffen werden können/müssen, um die Anforderungen erfolgreich zu erheben und welchen Zweck diese erfüllt hätten. Hier können auch weniger formale Ansätze gewählt werden, es müssen nicht zwingend die o.g. Mockups, Prototypen sein.
+</file>
+
+<file path="abgabe/sections/kapitel3.tex">
+\section{Funktionale Anforderungen}
+
+% Fertigen Sie hier eine Liste aller funktionalen Anforderungen an. Halten Sie sich dabei an die Formatierung aus der Vorlesung und Übung. Sortieren Sie die Anforderungen nach Priorität. Die Priorität erhalten Sie aus dem Video. Falls etwas unklar ist, fragen Sie Ihren Customer-Proxy.
+
+\begin{enumerate}
+    \item Es muss ein Repository geben, in das Foliensätze hochgeladen werden können
+    \item Es soll möglich sein einzelne Folien aus dem Repo zu PowerPoint zu kopieren
+    \item Similar Slides soll Folien, die sich genau so schon im Repo befinden nicht nochmal speichern
+    \item Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden, sortiert nach Änderungsdatum
+    \item Ein Ähnlichkeitsmaß soll die Ähnlichkeit der Folien messen
+    \item Es muss möglich sein, neue Folien im Repository speichern zu können
+    \item Man sollte kleinere Behälter im Repo anlegen können, in denen Mitarbeiter ihre Foliensätze hochladen können
+\end{enumerate}
+
+\subsection{Use Case-Diagramm}
+
+% Viele der folgenden Unterkapitel sind leer. Füllen Sie sie entsprechend Ihren SWT-Kenntnissen; bedenken Sie dabei auch, dass ein UML-Diagramm oder auch ein Use Case ohne Erläuterung oft nicht aussagekräftig ist. Scheuen Sie sich also nicht, noch Kommentare oder weitere Angaben zu machen, wenn das der Klärung dient
+
+\includegraphics[scale=0.6]{sections/Unbenanntes Diagramm.drawio.png}
+
+\pagebreak
+
+\subsection{Use Case-Beschreibungen}
+
+% Abläufe mit interessanter Interaktion zwischen einem Akteur und verschiedenen Systemteilen werden als Use Cases beschrieben. Zu jedem Use Case kann es weitere, detaillierende Anforderungen geben, die dort angegeben sind (z.B R412). Rein interne Abläufe werden unter Umständen anders notiert (z.B. Ablauf- oder Sequenzdiagramm). Hier handelt es sich um Anforderungen des Kunden.
+
+
+%%%% BEGIN - VORLAGE FÜR USE CASES %%%%
+% Erstellen Sie eine eigene Datei für jeden Use Case
+
+\subsubsection{UC: Foliensätze hochladen}
+
+\input{sections/uc-tables/01_Use_Case-FILE_UPLOAD}
+\\[0.5cm]
+
+\subsubsection{UC: Folien ansehen}
+\input{sections/uc-tables/02_Use_Case-FOLIEN_ANSEHEN}
+
+\subsubsection{UC: Einzelne Folien rauskopieren}
+\input{sections/uc-tables/03_Use_Case-FOLIEN_KOPIEREN}
+%%%% END - VORLAGE FÜR USE CASES %%%%
+</file>
+
+<file path="abgabe/sections/kapitel4.tex">
+\section{Qualitätsanforderungen}
+
+% Fertigen Sie hier eine Liste aller nicht-funktionalen Anforderungen an.
+\begin{enumerate}
+    \item Der Code soll lesbar und gut modifizierbar sein
+    \item Die Ähnlichkeit wird in der Priorität: Titel, Graphiken, Bilder, dann Text bestimmt
+    \item Es soll über VisualBasic auf die XML-Struktur der Präsentationen zugegriffen werden
+\end{enumerate}
+
+\subsection{Qualitätsziele des Projekts}
+
+% Beschreiben Sie hier die einzelnen Qualitätsziele, die an die Software gestellt werden und wie diese am Ende des Projektes gemessen werden können. Beispielsweise könnte Sicherheit ein Qualitätsziel sein. Konkretiesieren Sie dieses und beschreiben Sie, was (hier Sicherheit) in Ihrer Software bedeutet und an welchen Stellen Sie besonders Acht geben müssen. Um zu beweisen, dass die Qualitätsziele erreicht wurden, müssen diese gemessen werden können. Überlegen Sie sich ein Verfahren, um die einzelnen Ziele messen zu können (bei Sicherheit könnte dies Beispielsweise ein Pentest sein.)
+
+% Hier sind nur grobe Überlegungen notwendig. Tierfergehend werden Sie dies erst in SWQ kennenlernen.
+
+\subsection{Qualitäts-Prioritäten des Kunden}
+
+% Anhand der Informationen aus dem Video sollen die Anforderungen hier priorisiert werden. Wenn etwas unklar ist, fragen Sie Ihren Customer-Proxy
+
+Die Qualitätsziele sind wie folgt absteigend priorisiert:
+\begin{itemize}
+    \item ...
+\end{itemize}
+
+\subsection{Wie Qualitätsziele erreicht werden sollen}
+</file>
+
+<file path="abgabe/sections/kapitel6.tex">
+\section{Probleme und Risiken}
+\begin{enumerate}
+	\item \textbf{WENN} Die Unterscheidung von Folien aufgrund ihrer XML-Struktur nicht wie geplant funktioniert\\
+	      \textbf{DANN} Ist die zentrale Anforderung nach einer einfachen und strukturierten Differenzierung der Folien nicht mehr erfüllt. Konsequenz: Es brauch eine neue schnelle und verlässliche alternative Methode zur Erkennung von Unterschieden zwischen Folien.
+
+	\item \textbf{WENN} ...\\
+	      \textbf{DANN} ... Konsequenz: ...
+\end{enumerate}
+
+\textbf{Abhilfe:}
+\begin{enumerate}
+	\item ...
+	\item ...
+\end{enumerate}
+</file>
+
+<file path="abgabe/sections/kapitel7.tex">
+\section{Optionen zur Aufwandsreduktion}
+
+% Sehr wichtig: Klären Sie gleich zu Anfang, welche Funktionen und Anforderungen für den Kunden möglicherweise nicht ganz so wichtig sind. Dort kann man angreifen, wenn nicht alles zu machen ist. Falls Abstriche nicht klar sind, fragen Sie Ihren Customer-Proxy.
+
+\subsection{Mögliche Abstriche}
+Eine mögliche Maßnahme zur Aufwandsreduktion ist das Weglassen der Unterrepos für Mitarbeitende. Dies ist ein Feature, das gut in einer Erweiterung und bei erfolgreicher Adoption hinzugefügt werden kann.
+\noindent Anfänglich wäre es denkbar das Produkt nur auf den Lehrbetrieb des Dozierenden auszurichten.
+
+\subsection{Inkrementelle Arbeit}
+Ein möglicher Ansatz für Inkrementelles Arbeiten würde die einelnen Features wie folgt sortieren:
+
+\begin{enumerate}
+    \item Das Auslesen und analysieren von Inhalten aus einer .pptx-Datei
+    \item Das Vergleichen der Inhalte von zwei unterschiedlichen .pptx-Datein anhand bestimmter Metriken
+    \item Das Hinzufügen und Abrufen von Präsentationen aus einem externen Repository
+    \item Eine Hierarchie der Dateien nach erkannten Unterschieden schaffen.
+    \item Die enge Einbindung des Programms in PowerPoint implementieren
+    \item Ein intuitives UI und \textit{polish}
+\end{enumerate}
+</file>
+
+<file path="abgabe/src/.$Unbenanntes Diagramm.drawio.bkp">
+<mxfile host="Electron">
+  <diagram name="Seite-1" id="5rQ6wnE9L6xJwz1M1tXa">
+    <mxGraphModel dx="1189" dy="912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-5" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-10" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-11" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" value="Dozent*in" vertex="1">
+          <mxGeometry height="60" width="30" x="140" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=110;height=30;fillColor=none;" value="Similar Slides" vertex="1">
+          <mxGeometry height="340" width="590" x="210" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-14" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-16" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="320" />
+              <mxPoint x="380" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=none;" value="Repository" vertex="1">
+          <mxGeometry height="80" width="130" x="840" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Foliensätze hochladen" vertex="1">
+          <mxGeometry height="80" width="120" x="240" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Folien ansehen" vertex="1">
+          <mxGeometry height="80" width="120" x="240" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Einzelne Folien rauskopieren" vertex="1">
+          <mxGeometry height="80" width="120" x="240" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Ähnlichkeitsmaß vergleicht die Folien mit Folien des Repositories" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-13" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-4" style="endArrow=open;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=default;" target="d2JQ3Dp9smUENCbu-pIE-12" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="362" y="320" as="sourcePoint" />
+            <mxPoint x="442" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-17" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="320" />
+              <mxPoint x="400" y="480" />
+            </Array>
+            <mxPoint x="947" y="440" as="sourcePoint" />
+            <mxPoint x="470" y="648" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-22" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" target="d2JQ3Dp9smUENCbu-pIE-12" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Folie neu speichern, wenn noch nicht im Repo enthalten" vertex="1">
+          <mxGeometry height="80" width="120" x="525" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-23" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-20" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-12" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Neben ähnlichen Folien speichern, wenn ähnliche Folien im Repo" vertex="1">
+          <mxGeometry height="80" width="130" x="660" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-24" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-21" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-12" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Nicht speichern, wenn identische Folie bereits im Repo" vertex="1">
+          <mxGeometry height="80" width="120" x="410" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-26" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-20" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-27" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+</file>
+
+<file path="abgabe/src/Unbenanntes Diagramm.drawio">
+<mxfile host="Electron">
+  <diagram name="Seite-1" id="5rQ6wnE9L6xJwz1M1tXa">
+    <mxGraphModel dx="1012" dy="590" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-5" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-10" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-11" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=none;" value="Dozent*in" vertex="1">
+          <mxGeometry height="60" width="30" x="130" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=110;height=30;fillColor=none;" value="Similar Slides" vertex="1">
+          <mxGeometry height="290" width="510" x="210" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=none;" value="Repository" vertex="1">
+          <mxGeometry height="80" width="130" x="570" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Foliensätze hochladen" vertex="1">
+          <mxGeometry height="80" width="120" x="310" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Folien ansehen" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="d2JQ3Dp9smUENCbu-pIE-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;" value="Einzelne Folien rauskopieren" vertex="1">
+          <mxGeometry height="80" width="120" x="310" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="0enEIHjVgxH51z54H9Ul-1" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0enEIHjVgxH51z54H9Ul-2" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0enEIHjVgxH51z54H9Ul-3" edge="1" parent="1" source="d2JQ3Dp9smUENCbu-pIE-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" target="d2JQ3Dp9smUENCbu-pIE-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
+</file>
+
+<file path="DATEN - RE_D_02.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {2}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {1}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Folien dürfen beim Hochladen nicht verloren gehen}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn Folien in das Repository hochgeladen werden, entscheidet die Software Similar Slides, ob die Folie
+einzeln, neben ähnlichen, sich bereits im Repository befindlichen Folien, oder nicht gespeichert werden soll. Dabei darf es nicht passieren, dass eine Folie fälschlicherweise nicht gespeichert wird, obwohl sie noch nicht im Repository enthalten ist. Passiert dies doch hat das für die Dozierenden zur Folge, dass sie die Folie entweder
+lange suchen oder ganz neu erstellen müssen, falls sie nicht mehr auffindbar ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System darf nur Folien, bei denen es sich sicher ist, dass sie genau so bereits im Repository vorhanden
+sind, nicht speichern. Alle anderen müssen gespeichert werden. Dabei ist es verkraftbar, wenn das System versehentlich identische Folien doppelt speichert, es dürfen nur in keinem Fall Folien verloren gehen.}
+</file>
+
+<file path="DATEN - RE_D_05.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {5}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss erkennen können, dass eine Folie neu ist}
+
+% Kontext der Anforderung
+\def \requirementContext {Dieser Record hängt mit Record 4 zusammen. Stellt das Ähnlichkeitsmaß keine Ähnlichkeit fest, so muss die Folie einzeln gespeichert werden, weil sonst keine geordnete Speicherung der Folien im Repository möglich ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System wird durch dieses Feature in der Lage sein, auch neue Folien abzuspeichern. Ab welchem Ergebnis des Ähnlichkeitsmaßes eine Folie als neu gilt ist nicht fest definiert und muss während der Entwicklung erarbeitet werden.}
+</file>
+
+<file path="DATEN - RE_D_07.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {7}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {22.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {17}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {4}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, soll die Software Similar Slides erkennen können,
+ob die Folien jeweils bereits im Repository enthalten sind oder ob sich ähnliche Folien im Repository befinden. Kann dies nicht unterschieden werden, so unterscheidet sich das Repository nicht von der aktuellen Speicherung der Foliensätze und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository. Die Gewichtung dieser Prüfung ist in Record 6 beschrieben. }
+</file>
+
+<file path="DATEN - RE_D_08.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {8}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {6}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Titel, Text und Graphiken sollen im Ähnlichkeitsmaß verschieden gewichtet werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Das Ähnlichkeitsmaß hat noch keine Möglichkeit um zu erkennen, wie ähnlich sich zwei Folien inhaltlich sind. Die verschiedene Gewichtung von Text, Titel und Graphiken soll dabei helfen und liegt daran, dass die inhaltliche Aussage einer Folie in erster Linie am Text und danach am Titel hängt und Graphiken gleich bleiben können, obwohl sich die eigentliche Botschaft schon geändert hat.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Ähnlichkeitsmaß muss anhand der Ähnlichkeit von Titel, Text und Graphiken entscheiden können, ob zwei Folien ähnlich zueinander sind. Gewünscht ist, dass der Text am höchsten gewichtet ist, gefolgt vom Titel und zuletzt von den Graphiken. Durch diese Gewichtung soll das Ähnlichkeitsmaß entscheiden können, ob Folien ähnlich zueinander sind und die Software weiß dadurch, ob Folien neu oder neben alten gespeichert werden müssen. Ab welchem Ähnlichkeitsmaß Folien als ähnlich gelten, ist offen und wird in der Entwicklung erarbeitet. }
+</file>
+
+<file path="DATEN - RE_D_09.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {9}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Es muss ein Repository geben, in das Foliensätze hochgeladen werden können}
+
+% Kontext der Anforderung
+\def \requirementContext {Die Folien werden zur Zeit in verschiedenen Foliensätzen, meist lokal, gespeichert und es ist schwierig einzelne Folien in hunderten bis tausenden anderen Folien wiederzufinden. Diese Suche ist sehr zeitaufwendig und erfordert, dass man sich daran erinnert, wo eine bestimmte Folie ungefähr zu finden ist.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Es soll möglich sein, Foliensätze in das Repository hochzuladen, um sie dort organisiert zu speichern und mehr Übersicht zu bieten. Dazu soll das Repository außerdem durch in anderen Records beschriebene Funktionen ergänzt werden, die z.B. ermöglichen, dass identische Folien nicht doppelt gespeichert werden.}
+</file>
+
+<file path="DATEN - RE_D_10.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {10}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {23.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {10}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {In der Arbeit der Dozierenden kommt es häufig vor, dass ein und dieselbe Folie immer wieder weiterentwickelt wird. In der aktuellen Speicherung der Folien in Foliensätzen ist es schwierig nachzuvollziehen, wie sich eine Folie weiterentwickelt, weil die Folien auf verschiedene Dateien verstreut sind. }
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das Repository soll in der Lage sein, ähnliche Folien nebeneinander gestellt zu speichern, um einen Überblick darüber zu bieten, wie sich eine Folie mit der Zeit weiterentwickelt. Ob zwei Folien ähnlich zueinander sind, bestimmt das in anderen Records beschriebene Ähnlichkeitsmaß.}
+</file>
+
+<file path="DATEN - RE_D_12.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {12}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {20}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Mit VisualBasic auf die XML Struktur der .pptx Dateien zugreifen}
+
+% Kontext der Anforderung
+\def \requirementContext {Alle Formate der Microsoft Office Suite basieren auf einem zugrundeliegenden XML-Dokument. In diesem werden die Textabschnitte, Graphiken und Bilder gespeichert. Die Office-Programme interpretieren diesen Inhalt dann zu einem Dokument.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Similar Slides kann direkt auf die innere Struktur der Präsentation zugreifen und muss keine rein visuelle Analyse von außen durchführen. Mit der Schnittstelle zwischen unserem Programm und XML ist unsere Einschätzung und Berechnung der Ähnlichkeit präziser, schneller und verlässlicher.}
+</file>
+
+<file path="DATEN - RE_D_13.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {13}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {21}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Einzelne Folien aus dem Repository nach PowerPoint kopieren}
+
+% Kontext der Anforderung
+\def \requirementContext {Beim Entwickeln neuer Folien ist es vorteilhaft, wenn man die Möglichkeit hat alte und neue Versionen von einzelnen Slides zu einer neuen zusammenzufügen. Durch Trial-and-Error oder eine Befragung ist man eventuell zu dem Schluss gekommen, dass eine vorherige Version der Folie z.B. verständlicher ist und so ist es möglich diese direk in den aktuellsten Foliensatz zu integrieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Daraus folgt, dass Similar Slides eine direkte Schnittstelle mit PowerPoint haben muss und nicht ein simples Dateien-Versionierungs-Programm sein kann. Allerdings vereinfacht dieses Feature die Bedienung, insbesondere im Kontext der Vereinigung zweier unterschiedlicher Folienversionen.}
+</file>
+
+<file path="DATEN - RE_D_14.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {14}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {22}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Similar Slides in einer objektorientierten Programmiersprache}
+
+% Kontext der Anforderung
+\def \requirementContext {Verwendet man OOP in der Entwicklung, so ist der Code (insbesondere die Ähnlichkeitslogik) gut strukturiert, modular und für zukünftige Entwickler*innen einfach zu warten und anzupassen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Die Menge der sinnvoll nutzbaren Sprachen, die benutzt werden könnten, um Similar Slides zu entwickeln, verkleinert sich auf Java, C++, Kotlin u.a.}
+</file>
+
+<file path="DATEN - RE_D_17.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {17}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Niklas Käsehagen, OneTutor (Customer Proxy)}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Akzeptiert}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {7}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ähnlichkeitsmaß muss entscheiden können, welche Folien ähnlich zueinander sind}
+
+% Kontext der Anforderung
+\def \requirementContext {Wenn ein Foliensatz in das Repository hochgeladen wird, entscheidet Similar Slides für jede Folie, ob und wie sie gespeichert wird. Kann dies nicht unterschieden werden, so entsteht kein organisierter Foliensatz mit Versionierung für jede Folie. Diese Speicherung würde sich nicht von der aktuellen Speicherung der Foliensätze unterscheiden und die Dozierenden müssen viel Zeit aufwenden, um Folien zu suchen und zu organisieren.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Das System prüft die mögliche Ähnlichkeit jeder Folie mit Folien im Repository mit einem Ähnlichkeitsmaß. Dieses soll die verschiedenen Bestandteile der Folien verschieden Gewichten, was in einem anderen Record genauer beschrieben wurde. }
+</file>
+
+<file path=".gitignore">
+*/.build
+*.log
+</file>
+
+<file path="DATEN - RE_D_11.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {11}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Abgelöst}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {19}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Identische Folien sollen nicht gespeichert werden}
+
+% Kontext der Anforderung
+\def \requirementContext {Während der Entwickung der Folien kann es vorkommen, dass zwei Tutor*innen die selbe Änderung vornehmen oder man versucht eine bereits vorhandene Version der Folien erneut hochzuladen. Damit das Repo übersichtlich bleibt sollen komplett identische Versionen nicht gespeichert werden.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Mit dem implementierten Ähnlichkeitsmaß wird die Ähnlichkeit bestimmt. Ist diese Ähnlichkeit maximal, so wird die Folie, die versucht wurde hochzuladen, mit einem Vermerk auf die bereits existierende, nicht ins Repo übernommen.}
+</file>
+
+<file path="DATEN - RE_D_15.tex">
+%% Allgemeines -----------------------------------
+
+% Fortlaufende Nummerierung - Entweder 1, 2, 3, 4, ... oder mit einem semantischen Schema
+\def \decisionID {15}
+
+% Datum, an dem der Record anefertigt wurde
+\def \decisionDate {26.11.2026}
+
+% Wer hat an dem Record mitgewirkt?
+\def \decisionParticipants {Quentin Becker}
+
+% Der Status in dem sich die Anforderung in diesem Record aktuell befindet.
+% Möglichkeiten: Vorgeschlagen, Akzeptiert, Abgelehnt, Abgelöst
+\def \decisionStatus {Vorgeschlagen}
+
+% ID des Records, der diesen Record ablöst, falls zutreffend
+\def \decisionSuperseded {}
+
+% ID des Records, den dieser Record ablöst, falls zutreffend
+\def \decisionSuperseding {}
+
+%% Anforderung -----------------------------------
+
+% Titel der Anforderung
+\def \requirementTitle {Ausschließlich .pptx-Dateien unterstützen}
+
+% Kontext der Anforderung
+\def \requirementContext {Präsentations-Folien können in vielen unterschiedlichen Datei-Formaten (.pptx, .odp, .pdf, etc.) vorliegen. Diese alle zu unterstützen ist teilweise unmöglich (.pdf) oder würde erschwerende Konsequenzen mit sich bringen.}
+
+% Konsequenz der Anforderung
+\def \requirementConsequences {Personen die Microsoft Alternativen (LibreOffice u.a.) benutzen und tendenziell die OpenDocument-Formate wählen würden, werden benachteiligt und gezwungen, das weniger gut unterstützte .pptx-Format zu verwenden. Für die Software vereinfacht diese Einschränkung jedoch die Entwicklung und Wartung, da auf weniger Edge-Cases und Format-Eigenheiten Rücksicht genommen werden muss.}
+</file>
+
+<file path="TODO.md">
+| Nr. | Anforderung  | Art der Anforderung |  Abdeckender Record    | Validiert |
+|-----|--------------|---------------------|------------------------|-----------|
+| 01 | Es muss ein Repository geben, in das Foliensätze hochgeladen werden können | funktional | 9 | ja |
+| 02 | Similar Slides soll Folien, die sich genau so schon im Repo befinden nicht nochmal speichern | funktional  | 19 | ja |
+| 03 | Leicht verschiedene Folien sollen nebeneinander gestellt gespeichert werden, sortiert nach Änderungsdatum | funktional | 18 | ja |
+| 04 | Es soll möglich sein einzelne Folien aus dem Repo zu PowerPoint zu kopieren | funktional | 21 | ja |
+| 05 | Ein Ähnlichkeitsmaß soll die Ähnlichkeit der Folien messen | funktional | 17 | ja |
+| 06 | Man sollte kleinere Behälter im Repo anlegen können, in denen Mitarbeiter ihre Foliensätze hochladen können | funktional | - | nein |
+| 07 | Der Code, insbesondere die Ähnlichkeitslogik, soll lesbar und gut verständlich sein, damit er später von anderen Entwicklern einfach weiterentwickelt und angepasst werden kann | nicht-funktional | 16 | ja |
+| 08 | Funktionsweise des Ähnlichkeitsmaßes: Erst wird auf den Titel geguckt, dann auf Graphiken und Bilder, zuletzt auf den Text | nicht-funktional | 8 | ja |
+| 09 | Die Software soll keine Folien "fressen" | nicht-funktional | 2 | ja |
+| 10 | Die Software soll mit VisualBasic auf die XML Struktur der .pptx Dateien zugreifen | nicht-funktional | 20 | ja |
+| 11 | Die Software soll in einer objektorientierten Programmiersprache geschrieben werden | Constraint | 22 | ja |
+| 12 | Nur das Format .pptx soll unterstützt werden | Constraint | 23 | ja |
+| 13 | Es muss möglich sein, neue Folien im Repository speichern zu können | funktional | 5 | ja |
+</file>
+
+</files>
