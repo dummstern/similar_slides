@@ -1,25 +1,46 @@
 \section{Qualitätsanforderungen}
 
-% Fertigen Sie hier eine Liste aller nicht-funktionalen Anforderungen an.
 \begin{enumerate}
-    \item Der Code soll lesbar und gut modifizierbar sein
-    \item Die Ähnlichkeit wird in der Priorität: Titel, Graphiken, Bilder, dann Text bestimmt
-    \item Es soll über VisualBasic auf die XML-Struktur der Präsentationen zugegriffen werden
+    \item Der Code, insbesondere die Ähnlichkeitslogik, soll lesbar und gut modifizierbar sein (Anf. 07)
+    \item Das Ähnlichkeitsmaß prüft in der Priorität: Titel, dann Graphiken und Bilder, zuletzt Text (Anf. 08)
+    \item Es soll (über VisualBasic) auf die XML-Struktur der Präsentationen zugegriffen werden (Anf. 10)
 \end{enumerate}
 
 \subsection{Qualitätsziele des Projekts}
 
-% Beschreiben Sie hier die einzelnen Qualitätsziele, die an die Software gestellt werden und wie diese am Ende des Projektes gemessen werden können. Beispielsweise könnte Sicherheit ein Qualitätsziel sein. Konkretiesieren Sie dieses und beschreiben Sie, was (hier Sicherheit) in Ihrer Software bedeutet und an welchen Stellen Sie besonders Acht geben müssen. Um zu beweisen, dass die Qualitätsziele erreicht wurden, müssen diese gemessen werden können. Überlegen Sie sich ein Verfahren, um die einzelnen Ziele messen zu können (bei Sicherheit könnte dies Beispielsweise ein Pentest sein.)
+\begin{description}
+    \item[Zuverlässigkeit / Datenintegrität]
+          Es darf keine Folie verloren gehen. Jede hochgeladene Folie ist entweder neu im Repository gespeichert oder durch eine identische Folie abgedeckt. Besondere Aufmerksamkeit gilt der Duplikaterkennung (Anf. 02), da hier fälschlich als ``identisch'' erkannte Folien verworfen würden.\\
+          \emph{Messung:} Testfall mit einem Foliensatz bekannter Größe. Nach dem Upload muss jede Folie im Repository auffindbar sein (Anzahl Folien vor/nach Upload, Vergleich mit erwartetem Ergebnis). Zielwert: 0 verlorene Folien.
 
-% Hier sind nur grobe Überlegungen notwendig. Tierfergehend werden Sie dies erst in SWQ kennenlernen.
+    \item[Funktionale Korrektheit des Ähnlichkeitsmaßes]
+          Das Maß muss identische, leicht abweichende und verschiedene Folien zuverlässig unterscheiden und dabei die Gewichtung Titel $>$ Graphiken/Bilder $>$ Text einhalten.\\
+          \emph{Messung:} Testkorpus aus Folienpaaren mit bekannter Ähnlichkeit (identisch, nur Text geändert, nur Bild geändert, komplett verschieden). Auswertung der Trefferquote und der Fehlklassifikationen. Zusätzlich Tests, die die Prioritätsreihenfolge prüfen.
+
+    \item[Wartbarkeit (Lesbarkeit, Modifizierbarkeit)]
+          Andere Entwickler müssen die Ähnlichkeitslogik schnell verstehen und anpassen können, z.\,B. um die Gewichtung zu ändern.\\
+          \emph{Messung:} Code-Reviews anhand einer Checkliste (Namensgebung, Kommentierung, Funktionslänge), statische Analyse (z.\,B. Zyklomatische Komplexität) und die Prüfung, dass die Ähnlichkeitslogik in einem klar abgegrenzten Modul liegt. Optional: ein fachfremder Entwickler ändert die Gewichtung und stoppt die Zeit.
+
+    \item[Kompatibilität / Interoperabilität]
+          Die Software muss .pptx-Dateien korrekt über deren XML-Struktur lesen und Folien in PowerPoint übernehmen können (Anf. 04, 10, 12).\\
+          \emph{Messung:} Testen mit .pptx-Dateien aus verschiedenen PowerPoint-Versionen. Kopierte Folien müssen in PowerPoint ohne Fehler und Formatverlust geöffnet werden.
+\end{description}
 
 \subsection{Qualitäts-Prioritäten des Kunden}
 
-% Anhand der Informationen aus dem Video sollen die Anforderungen hier priorisiert werden. Wenn etwas unklar ist, fragen Sie Ihren Customer-Proxy
-
 Die Qualitätsziele sind wie folgt absteigend priorisiert:
 \begin{itemize}
-    \item ...
+    \item Zuverlässigkeit / Datenintegrität (keine Folien verlieren)
+    \item Funktionale Korrektheit des Ähnlichkeitsmaßes
+    \item Wartbarkeit (Lesbarkeit und Modifizierbarkeit des Codes)
+    \item Kompatibilität / Interoperabilität (.pptx, VisualBasic/XML)
 \end{itemize}
 
 \subsection{Wie Qualitätsziele erreicht werden sollen}
+
+\begin{itemize}
+    \item \textbf{Zuverlässigkeit:} Folien werden nie gelöscht oder überschrieben, sondern nur zusätzlich abgelegt. Bei Unsicherheit der Ähnlichkeitsprüfung wird die Folie lieber als neue Variante gespeichert als verworfen. Automatisierte Tests für Upload und Duplikaterkennung.
+    \item \textbf{Korrektheit:} Das Ähnlichkeitsmaß wird gegen einen Testkorpus mit bekannten Ergebnissen validiert. Die Prüfung läuft stufenweise (Titel, Graphiken/Bilder, Text).
+    \item \textbf{Wartbarkeit:} Die Ähnlichkeitslogik wird in eigenen, klein gehaltenen Klassen gekapselt (objektorientierte Sprache, Anf. 11). Es gelten einheitliche Coding-Guidelines und Code-Reviews vor dem Merge.
+    \item \textbf{Kompatibilität:} Zugriff auf die .pptx-XML-Struktur ausschließlich über eine eigene Zugriffsschicht in VisualBasic, sodass Änderungen am Dateiformat nur dort angepasst werden müssen.
+\end{itemize}
